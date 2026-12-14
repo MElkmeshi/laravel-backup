@@ -1,0 +1,12 @@
+{
+  "ports": "spatie/laravel-backup",
+  "parity": "partial",
+  "missing": [
+    "Translated notifications (English only)",
+    "Logging to a named log channel",
+    "Custom notifiable and notification classes",
+    "Setting the Slack channel for notifications",
+    "Disk write options for backups (backup_options)",
+    "Deprecated EncryptBackupArchive listener"
+  ]
+}
